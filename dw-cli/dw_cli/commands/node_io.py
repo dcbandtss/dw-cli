@@ -45,7 +45,7 @@ def list_nodes_by_output(
         --project-env PROD
 
       # 只取节点 ID 和名称
-      dw-cli list-nodes-by-output --outputs "my_project.123456789.sql" --project-env PROD \
+      dw-cli list-nodes-by-output --outputs "my_project.my_task.sql" --project-env PROD \
         --query "Data[*].NodeList[*].{Id:NodeId,Name:NodeName}"
 
     

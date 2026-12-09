@@ -182,5 +182,5 @@ dw-cli --credentials-file C:\path\credentials.ini -p myprofile doctor
 - GetMetaMetrics/GetMetaStorageTrend: use GET method via core/pop_http.py
 - run-trigger-node: app_id=project_id, timestamps are 13-digit milliseconds
 - list-dags OpSeq: from get-dag Data.OpSeq, not run-cycle-dag-nodes return value
-- Multi-tenant: --profile sjzlodps / --profile idg_prod
+- Multi-tenant: --profile <profile_name> (names defined in ~/.alibabacloud/credentials.ini)
 - Write .py files: use [System.IO.File]::WriteAllText + UTF8Encoding($false) (no BOM)

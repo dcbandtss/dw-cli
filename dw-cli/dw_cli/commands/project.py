@@ -487,7 +487,7 @@ def add_project_member_to_role(
     \b
     🚀 Examples:
       dw-cli add-project-member-to-role --project-id 123456 \\
-        --user-id 5282286069837289385 --role-code role_project_dev
+        --user-id <user_id> --role-code role_project_dev
 
     \b
     📦 Output JSON Structure:
@@ -514,7 +514,7 @@ def create_project_member(
     \b
     🚀 Examples:
       dw-cli create-project-member --project-id 123456 \\
-        --user-id 5282286069837289385 --role-code role_project_dev
+        --user-id <user_id> --role-code role_project_dev
 
     \b
     📦 Output JSON Structure:
@@ -543,7 +543,7 @@ def delete_project_member(
     \b
     🚀 Examples:
       dw-cli delete-project-member --project-id 123456 \\
-        --user-id 5282286069837289385 --confirm
+        --user-id <user_id> --confirm
 
     \b
     📦 Output JSON Structure:
@@ -575,7 +575,7 @@ def remove_project_member_from_role(
     \b
     🚀 Examples:
       dw-cli remove-project-member-from-role --project-id 123456 \\
-        --user-id 5282286069837289385 --role-code role_project_dev
+        --user-id <user_id> --role-code role_project_dev
 
     \b
     📦 Output JSON Structure:

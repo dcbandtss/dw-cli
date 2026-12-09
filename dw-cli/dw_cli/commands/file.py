@@ -233,7 +233,7 @@ def create_file(
     ctx: typer.Context,
     project_id: int = typer.Option(None, "--project-id", help="工作空间 ID（与 --project-identifier 二选一）"),
     project_identifier: str = typer.Option(None, "--project-identifier", help="项目标识符（与 --project-id 二选一）"),
-    file_name: str = typer.Option(..., help="文件名，如 123456789.sql"),
+    file_name: str = typer.Option(..., help="文件名，如 my_task.sql"),
     file_type: int = typer.Option(
         ..., help="文件类型（节点编码），常用：10=ODPS SQL, 23=DI 离线同步, 24=ODPS Script, "
                   "225=ODPS Spark, 11=ODPS MR, 221=PyODPS 2, 1221=PyODPS 3, "
@@ -996,7 +996,7 @@ def create_and_submit_file(
     ctx: typer.Context,
     project_id: int = typer.Option(None, "--project-id", help="工作空间 ID（与 --project-identifier 二选一）"),
     project_identifier: str = typer.Option(None, "--project-identifier", help="项目标识符（与 --project-id 二选一）"),
-    file_name: str = typer.Option(..., help="文件名，如 123456789.sql"),
+    file_name: str = typer.Option(..., help="文件名，如 my_task.sql"),
     file_type: int = typer.Option(
         ..., help="文件类型（节点编码），常用：10=ODPS SQL, 23=DI 离线同步, 24=ODPS Script, "
                   "225=ODPS Spark, 11=ODPS MR, 221=PyODPS 2, 1221=PyODPS 3, "
